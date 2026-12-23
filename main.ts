@@ -1,5 +1,5 @@
-// Exceeds Expectations (Barely) — the annual review a houseplant
-// files on the human who waters it, in a single line.
+// Exceeds Expectations (Barely)
+// The annual review a houseplant files on its human, one line.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -17,4 +17,4 @@ if (review.includes('\n')) {
 const destination = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(destination, { recursive: true });
 writeFileSync(join(destination, 'entry.txt'), review + '\n', 'utf8');
-console.log(`the houseplant filed a ${length}-character review`);
+console.log(`review filed, ${length} characters, barely exceeds`);
